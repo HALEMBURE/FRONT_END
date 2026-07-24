@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply transition-colors duration-200;
+}
+
+html {
+  scroll-behavior: smooth;
+  @apply bg-medical-navy text-medical-light;
+}
+
+body {
+  @apply bg-medical-navy text-medical-light;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  @apply w-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-medical-dark;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-medical-slate rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-medical-accent;
+}
+
+/* Skeleton Loading Animation */
+.skeleton {
+  @apply animate-shimmer;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.1) 0%,
+    rgba(255, 255, 255, 0.2) 50%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
+  background-size: 1000px 100%;
+}
+
+/* Custom Button Styles */
+.btn-primary {
+  @apply px-4 py-2 rounded-lg bg-gradient-accent text-white font-medium shadow-medical hover:shadow-medical-lg transition-all duration-200 hover:scale-105 active:scale-95;
+}
+
+.btn-secondary {
+  @apply px-4 py-2 rounded-lg bg-medical-dark text-medical-light font-medium border border-medical-slate hover:border-medical-accent shadow-medical transition-all duration-200;
+}
+
+.btn-ghost {
+  @apply px-4 py-2 rounded-lg text-medical-light hover:bg-medical-dark transition-colors duration-200;
+}
+
+/* Input Styles */
+.input-medical {
+  @apply w-full px-4 py-2 rounded-lg bg-medical-dark border border-medical-slate text-medical-light placeholder-medical-slate focus:outline-none focus:border-medical-accent focus:ring-2 focus:ring-medical-accent/20 transition-all duration-200;
+}
+
+/* Card Styles */
+.card-medical {
+  @apply rounded-lg bg-medical-dark border border-medical-slate shadow-medical hover:shadow-medical-lg transition-all duration-200;
+}
+
+.card-medical-elevated {
+  @apply rounded-lg bg-gradient-to-br from-medical-midnight to-medical-dark border border-medical-slate/50 shadow-medical-lg;
+}
+
+/* Badge Styles */
+.badge-success {
+  @apply inline-flex items-center gap-2 px-3 py-1 rounded-full bg-medical-success/10 text-medical-success text-sm font-medium;
+}
+
+.badge-warning {
+  @apply inline-flex items-center gap-2 px-3 py-1 rounded-full bg-medical-warning/10 text-medical-warning text-sm font-medium;
+}
+
+.badge-error {
+  @apply inline-flex items-center gap-2 px-3 py-1 rounded-full bg-medical-error/10 text-medical-error text-sm font-medium;
+}
+
+.badge-info {
+  @apply inline-flex items-center gap-2 px-3 py-1 rounded-full bg-medical-accent/10 text-medical-accent text-sm font-medium;
+}
+
+/* Glass Effect */
+.glass {
+  @apply backdrop-blur-md bg-white/5 border border-white/10;
+}
+
+/* Status Indicator */
+.status-indicator {
+  @apply inline-flex h-3 w-3 rounded-full;
+}
+
+.status-indicator-active {
+  @apply bg-medical-success animate-pulse;
+}
+
+.status-indicator-warning {
+  @apply bg-medical-warning animate-pulse-slow;
+}
+
+.status-indicator-inactive {
+  @apply bg-medical-slate;
+}
